@@ -1,5 +1,7 @@
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 
+# Claude's plan :0
+
 LANGUAGE_RULE = ('Write every reply and every generated field in {languageName}. '
                 'The technical corpus is written in English, but your answer must always be in {languageName}.')
 
