@@ -1,0 +1,14 @@
+__pycache__/
+*.py[codz]
+.venv/
+.vscode/
+.DS_Store
+
+.env
+.streamlit/
+.streamlit/secrets.toml
+qdrantDb/.lock
+.claude/
+.agents/
+outputs/screens/
+.outputs/
